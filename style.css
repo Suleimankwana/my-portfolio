@@ -240,3 +240,18 @@ nav a.active {
     border-radius: 6px;
     padding: 8px 12px;
 }
+
+@media (max-width: 600px) {
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    header nav a {
+        margin: 0;
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}
